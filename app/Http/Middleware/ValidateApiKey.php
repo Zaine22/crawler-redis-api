@@ -45,10 +45,10 @@ class ValidateApiKey
             ], 403);
         }
 
-        Log::info('API request authenticated', [
-            'ip'   => $request->ip(),
-            'path' => $request->path(),
-        ]);
+        // Log::info('API request authenticated', [
+        //     'ip'   => $request->ip(),
+        //     'path' => $request->path(),
+        // ]);
 
         return $next($request);
     }
